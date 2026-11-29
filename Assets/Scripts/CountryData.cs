@@ -5,5 +5,5 @@ public class CountryData : ScriptableObject
 {
     [Header("Základní informace")]
     public string countryName;
-    public Color countryColor; 
+    public Color countryColor = Color.white;
 }
