@@ -4,13 +4,13 @@ using System.Collections.Generic;
 public class RegionSelector : MonoBehaviour
 {
     [Header("Identifikace")]
-    public string regionName = "Sasko - HlavnÌ";
-    public string stateGroup = "Sasko"; // SlouûÌ k propojenÌ exkl·v
+    public string regionName;
+    public string stateGroup = "NÏmeckÈ cÌsa¯stvÌ";
 
     [Header("BarevnÈ f·ze")]
     public Color normalColor = new Color(0f, 0.19f, 0.33f);
     public Color hoverColor = new Color(0.2f, 0.5f, 0.8f);
-    public Color selectedColor = new Color(0.9f, 0.7f, 0.1f); // élut·/Zlat· pro v˝bÏr
+    public Color selectedColor = new Color(0.9f, 0.7f, 0.1f);
 
     [Header("Rychlost p¯echodu barev")]
     public float colorChangeSpeed = 8f;
@@ -18,27 +18,19 @@ public class RegionSelector : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     private Color targetColor;
 
-    // Statick˝ seznam pro hromadnÈ ˙pravy vöech kraj˘ na mapÏ
     private static List<RegionSelector> allRegions = new List<RegionSelector>();
-
-    // PAMÃç: Kter· skupina (st·t) je moment·lnÏ trvale zakliknut·
+    private static RegionSelector activeSelectedRegion = null;
     private static string activeSelectedGroup = "";
 
-    void Awake()
-    {
-        allRegions.Add(this);
-    }
-
-    void OnDestroy()
-    {
-        allRegions.Remove(this);
-    }
+    void Awake() { allRegions.Add(this); }
+    void OnDestroy() { allRegions.Remove(this); }
 
     void Start()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
         if (spriteRenderer != null)
         {
+            regionName = spriteRenderer.sprite != null ? spriteRenderer.sprite.name : gameObject.name;
             spriteRenderer.color = normalColor;
             targetColor = normalColor;
         }
@@ -46,14 +38,11 @@ public class RegionSelector : MonoBehaviour
 
     void Update()
     {
-        // Plynul˝ p¯echod barvy
         if (spriteRenderer != null)
-        {
             spriteRenderer.color = Color.Lerp(spriteRenderer.color, targetColor, Time.deltaTime * colorChangeSpeed);
-        }
 
-        // ZRUäENÕ V›BÃRU: KliknutÌ prav˝m tlaËÌtkem myöi (index 1)
-        if (Input.GetMouseButtonDown(1) && activeSelectedGroup != "")
+        if ((Input.GetMouseButtonDown(1) || Input.GetKeyDown(KeyCode.Escape)) &&
+            (activeSelectedRegion != null || activeSelectedGroup != ""))
         {
             DeselectAll();
         }
@@ -61,60 +50,49 @@ public class RegionSelector : MonoBehaviour
 
     void OnMouseEnter()
     {
-        // Zv˝raznÌ se POUZE tehdy, pokud tento kraj zrovna nenÌ trvale vybran˝
-        if (stateGroup != activeSelectedGroup)
-        {
-            SetGroupTargetColor(stateGroup, hoverColor);
-        }
+        if (!IsThisSelected()) targetColor = hoverColor;
     }
 
     void OnMouseExit()
     {
-        // Vr·tÌ se do norm·lu POUZE tehdy, pokud tento kraj zrovna nenÌ trvale vybran˝
-        if (stateGroup != activeSelectedGroup)
-        {
-            SetGroupTargetColor(stateGroup, normalColor);
-        }
+        if (!IsThisSelected()) targetColor = normalColor;
     }
 
     void OnMouseDown()
     {
-        // Pokud uû byl vybran˝ jin˝ st·t, nejprve ho odznaËÌme
-        if (activeSelectedGroup != "" && activeSelectedGroup != stateGroup)
+        if (activeSelectedRegion == this && activeSelectedGroup == "")
         {
-            DeselectAll();
+            activeSelectedRegion = null;
+            activeSelectedGroup = stateGroup;
+            SetGroupTargetColor(stateGroup, selectedColor);
+            Debug.Log($"Vybr·n CEL› ST¡T: {stateGroup}");
+            return;
         }
 
-        // NastavÌme tento st·t jako trvale vybran˝ a obarvÌme ho ûlutÏ
-        activeSelectedGroup = stateGroup;
-        SetGroupTargetColor(stateGroup, selectedColor);
+        if (activeSelectedGroup == stateGroup) return;
 
-        Debug.Log($"Trvale vybr·n kraj: {regionName} ze skupiny: {stateGroup}");
+        DeselectAll();
+        activeSelectedRegion = this;
+        targetColor = selectedColor;
+        Debug.Log($"Vybr·n KRAJ: {regionName} ({stateGroup})");
     }
 
-    // Pomocn· metoda pro obarvenÌ vöech Ë·stÌ jednoho st·tu
+    private bool IsThisSelected()
+    {
+        return activeSelectedRegion == this || (activeSelectedGroup != "" && activeSelectedGroup == stateGroup);
+    }
+
     private static void SetGroupTargetColor(string groupName, Color newColor)
     {
         foreach (var region in allRegions)
-        {
-            if (region.stateGroup == groupName)
-            {
-                region.targetColor = newColor;
-            }
-        }
+            if (region.stateGroup == groupName) region.targetColor = newColor;
     }
 
-    // Pomocn· metoda pro zruöenÌ ûlutÈho v˝bÏru (vyvol·no prav˝m tlaËÌtkem)
     private static void DeselectAll()
     {
         foreach (var region in allRegions)
-        {
-            if (region.stateGroup == activeSelectedGroup)
-            {
-                region.targetColor = region.normalColor;
-            }
-        }
+            region.targetColor = region.normalColor;
+        activeSelectedRegion = null;
         activeSelectedGroup = "";
-        Debug.Log("V˝bÏr kraje byl zruöen.");
     }
 }
