@@ -7,6 +7,11 @@ public class RegionSelector : MonoBehaviour
     public string regionName;
     public string stateGroup = "Nìmecké císaøství";
 
+    [Header("Ekonomika kraje (Prosinec)")]
+    public int population = 500000;
+    public int baseIncome = 10;      // Kolik penìz kraj vydìlá za mìsíc
+    public int developmentLevel = 1; // Úroveò rozvoje kraje
+
     [Header("Barevné fáze")]
     public Color normalColor = new Color(0f, 0.19f, 0.33f);
     public Color hoverColor = new Color(0.2f, 0.5f, 0.8f);
@@ -18,19 +23,24 @@ public class RegionSelector : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     private Color targetColor;
 
-    private static List<RegionSelector> allRegions = new List<RegionSelector>();
-    private static RegionSelector activeSelectedRegion = null;
+    public static List<RegionSelector> allRegions = new List<RegionSelector>();
+    public static RegionSelector activeSelectedRegion = null;
     private static string activeSelectedGroup = "";
 
     void Awake() { allRegions.Add(this); }
     void OnDestroy() { allRegions.Remove(this); }
+
+    void OnValidate()
+    {
+        regionName = gameObject.name;
+    }
 
     void Start()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
         if (spriteRenderer != null)
         {
-            regionName = spriteRenderer.sprite != null ? spriteRenderer.sprite.name : gameObject.name;
+            regionName = gameObject.name;
             spriteRenderer.color = normalColor;
             targetColor = normalColor;
         }
@@ -60,21 +70,33 @@ public class RegionSelector : MonoBehaviour
 
     void OnMouseDown()
     {
+        // 2. kliknutí na stejný kraj -> vybere celý stát
         if (activeSelectedRegion == this && activeSelectedGroup == "")
         {
             activeSelectedRegion = null;
             activeSelectedGroup = stateGroup;
             SetGroupTargetColor(stateGroup, selectedColor);
-            Debug.Log($"Vybrán CELÝ STÁT: {stateGroup}");
+            if (GameManager.instance != null) GameManager.instance.CloseProvincePanel();
             return;
         }
 
         if (activeSelectedGroup == stateGroup) return;
 
+        // 1. kliknutí -> vybere JEDEN KRAJ a otevøe jeho panel správy
         DeselectAll();
         activeSelectedRegion = this;
         targetColor = selectedColor;
-        Debug.Log($"Vybrán KRAJ: {regionName} ({stateGroup})");
+
+        if (GameManager.instance != null)
+        {
+            GameManager.instance.OpenProvincePanel(this);
+        }
+    }
+
+    // Vypoèítá aktuální pøíjem kraje podle jeho úrovnì
+    public int GetCurrentIncome()
+    {
+        return baseIncome * developmentLevel;
     }
 
     private bool IsThisSelected()
@@ -94,5 +116,10 @@ public class RegionSelector : MonoBehaviour
             region.targetColor = region.normalColor;
         activeSelectedRegion = null;
         activeSelectedGroup = "";
+
+        if (GameManager.instance != null)
+        {
+            GameManager.instance.CloseProvincePanel();
+        }
     }
 }
