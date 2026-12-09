@@ -169,7 +169,7 @@ GameObject:
   - component: {fileID: 51748749}
   - component: {fileID: 51748748}
   m_Layer: 0
-  m_Name: "B\u011Blomo\u0159sk\xE1 Kar\xE9lie_0"
+  m_Name: "B\u011Blomo\u0159sk\xE1 Kar\xE9lie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -262,8 +262,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "B\u011Blomo\u0159sk\xE1 Kar\xE9lie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -410,8 +413,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Yorkshire a Lancashire_0
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -465,7 +471,7 @@ GameObject:
   - component: {fileID: 80628352}
   - component: {fileID: 80628351}
   m_Layer: 0
-  m_Name: "Hali\u010D_0"
+  m_Name: "Hali\u010D"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -558,8 +564,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Hali\u010D"
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -599,6 +608,143 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 67db8b931ae54de4690e89ce71c7457b, type: 2}
+--- !u!1 &117304981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 117304982}
+  - component: {fileID: 117304984}
+  - component: {fileID: 117304983}
+  m_Layer: 5
+  m_Name: MoneyText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &117304982
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 117304981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.9300268, y: 0.69737, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 947493773}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -811, y: 0}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &117304983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 117304981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_sharedMaterial: {fileID: 4781971288332236329, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.9019608, g: 0.7607843, b: 0.47843137, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 15
+  m_fontSizeBase: 15
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 3.234604, z: 6.059021, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &117304984
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 117304981}
+  m_CullTransparentMesh: 1
 --- !u!1 &124875062
 GameObject:
   m_ObjectHideFlags: 0
@@ -613,7 +759,7 @@ GameObject:
   - component: {fileID: 124875066}
   - component: {fileID: 124875065}
   m_Layer: 0
-  m_Name: Morava a Slezsko_0
+  m_Name: Morava a Slezsko
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -706,8 +852,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Morava a Slezsko
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -854,8 +1003,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "St\u0159edn\xED Anglie_0"
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -909,7 +1061,7 @@ GameObject:
   - component: {fileID: 153994628}
   - component: {fileID: 153994627}
   m_Layer: 0
-  m_Name: "Chersonsk\xE1 gubernie_0"
+  m_Name: "Chersonsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1002,8 +1154,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Chersonsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -1043,6 +1198,138 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 32275047995a41742b51572bef8c0904, type: 2}
+--- !u!1 &176592793
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 176592794}
+  - component: {fileID: 176592797}
+  - component: {fileID: 176592796}
+  - component: {fileID: 176592795}
+  m_Layer: 5
+  m_Name: PauseButton
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &176592794
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 176592793}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.6422731, y: 1.7139279, z: 1.0971012}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 947493773}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 951, y: -0.6}
+  m_SizeDelta: {x: 160, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &176592795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 176592793}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 176592796}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 932989908}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_MethodName: TogglePause
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &176592796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 176592793}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 2afbdece962e11849aee75855309af09, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &176592797
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 176592793}
+  m_CullTransparentMesh: 1
 --- !u!1 &187951802
 GameObject:
   m_ObjectHideFlags: 0
@@ -1057,7 +1344,7 @@ GameObject:
   - component: {fileID: 187951806}
   - component: {fileID: 187951805}
   m_Layer: 0
-  m_Name: Tyrolsko a Vorarlbersko_0
+  m_Name: Tyrolsko a Vorarlbersko
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1150,8 +1437,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Tyrolsko a Vorarlbersko
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -1191,6 +1481,143 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 3719397d56d324c4a86fa56329540d49, type: 2}
+--- !u!1 &208033981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 208033982}
+  - component: {fileID: 208033984}
+  - component: {fileID: 208033983}
+  m_Layer: 5
+  m_Name: ProvNameText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &208033982
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208033981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1160484852}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -88.1, y: 55.3}
+  m_SizeDelta: {x: 175, y: 45}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &208033983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208033981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_sharedMaterial: {fileID: 4781971288332236329, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.9019608, g: 0.7607843, b: 0.47843137, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 18
+  m_fontSizeBase: 18
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &208033984
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208033981}
+  m_CullTransparentMesh: 1
 --- !u!1 &245337345
 GameObject:
   m_ObjectHideFlags: 0
@@ -1205,7 +1632,7 @@ GameObject:
   - component: {fileID: 245337349}
   - component: {fileID: 245337348}
   m_Layer: 0
-  m_Name: "B\xE1densko a W\xFCrttembersko_0"
+  m_Name: "B\xE1densko a W\xFCrttembersko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1300,6 +1727,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: "B\xE1densko a W\xFCrttembersko"
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -1339,6 +1769,143 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7a56f72c67761d94c8e903c0e84baf26, type: 2}
+--- !u!1 &280744777
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 280744778}
+  - component: {fileID: 280744780}
+  - component: {fileID: 280744779}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &280744778
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 280744777}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1217798456}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &280744779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 280744777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Rozvinout kraj (100 M)
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_sharedMaterial: {fileID: 4781971288332236329, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4286235366
+  m_fontColor: {r: 0.9019608, g: 0.7607843, b: 0.47843137, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 10
+  m_fontSizeBase: 10
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &280744780
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 280744777}
+  m_CullTransparentMesh: 1
 --- !u!1 &291117911
 GameObject:
   m_ObjectHideFlags: 0
@@ -1446,8 +2013,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Ji\u017En\xED Wales_0"
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -1501,7 +2071,7 @@ GameObject:
   - component: {fileID: 318979420}
   - component: {fileID: 318979419}
   m_Layer: 0
-  m_Name: "Horn\xED Uhry_0"
+  m_Name: "Horn\xED Uhry"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1594,8 +2164,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Horn\xED Uhry"
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -1702,7 +2275,7 @@ GameObject:
   - component: {fileID: 397337841}
   - component: {fileID: 397337840}
   m_Layer: 0
-  m_Name: "Akvit\xE1nie a Gasko\u0148sko_0"
+  m_Name: "Akvit\xE1nie a Gasko\u0148sko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1795,8 +2368,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Akvit\xE1nie a Gasko\u0148sko"
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -1850,7 +2426,7 @@ GameObject:
   - component: {fileID: 414559414}
   - component: {fileID: 414559413}
   m_Layer: 0
-  m_Name: "Bavorsk\xE9 kr\xE1lovstv\xED_0"
+  m_Name: "Bavorsk\xE9 kr\xE1lovstv\xED"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1945,6 +2521,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: "Bavorsk\xE9 kr\xE1lovstv\xED"
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -1984,6 +2563,143 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 337a23cb1d86ff14a82807afc9253546, type: 2}
+--- !u!1 &415730235
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 415730236}
+  - component: {fileID: 415730238}
+  - component: {fileID: 415730237}
+  m_Layer: 5
+  m_Name: ProvPoptext
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &415730236
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 415730235}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1160484852}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -87.36299, y: -19.4}
+  m_SizeDelta: {x: 175, y: 45}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &415730237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 415730235}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_sharedMaterial: {fileID: 4781971288332236329, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.9019608, g: 0.7607843, b: 0.47843137, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 18
+  m_fontSizeBase: 18
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 3.173645, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &415730238
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 415730235}
+  m_CullTransparentMesh: 1
 --- !u!1 &474057214
 GameObject:
   m_ObjectHideFlags: 0
@@ -1998,7 +2714,7 @@ GameObject:
   - component: {fileID: 474057218}
   - component: {fileID: 474057217}
   m_Layer: 0
-  m_Name: "Oulsk\xE1 gubernie_0"
+  m_Name: "Oulsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2091,8 +2807,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Oulsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -2146,7 +2865,7 @@ GameObject:
   - component: {fileID: 551107017}
   - component: {fileID: 551107016}
   m_Layer: 0
-  m_Name: Sedmihradsko_0
+  m_Name: Sedmihradsko
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2239,8 +2958,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Sedmihradsko
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -2387,8 +3109,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Severn\xED Wales_0"
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -2442,7 +3167,7 @@ GameObject:
   - component: {fileID: 558433390}
   - component: {fileID: 558433389}
   m_Layer: 0
-  m_Name: Hesensko-Nassavsko_0
+  m_Name: Hesensko-Nassavsko
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2537,6 +3262,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: Hesensko-Nassavsko
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -2590,7 +3318,7 @@ GameObject:
   - component: {fileID: 597176260}
   - component: {fileID: 597176259}
   m_Layer: 0
-  m_Name: "\xCEle-de-France a Normandie_0"
+  m_Name: "\xCEle-de-France a Normandie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2683,8 +3411,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "\xCEle-de-France a Normandie"
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -2738,7 +3469,7 @@ GameObject:
   - component: {fileID: 623355533}
   - component: {fileID: 623355532}
   m_Layer: 0
-  m_Name: "Nyl\xE1ndsk\xE1 gubernie_0"
+  m_Name: "Nyl\xE1ndsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2831,8 +3562,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Nyl\xE1ndsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -2886,7 +3620,7 @@ GameObject:
   - component: {fileID: 664953203}
   - component: {fileID: 664953202}
   m_Layer: 0
-  m_Name: "Vestf\xE1lsko_0"
+  m_Name: "Vestf\xE1lsko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2981,6 +3715,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: "Vestf\xE1lsko"
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -3034,7 +3771,7 @@ GameObject:
   - component: {fileID: 679678506}
   - component: {fileID: 679678505}
   m_Layer: 0
-  m_Name: Hannoversko_0
+  m_Name: Hannoversko
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3129,6 +3866,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: Hannoversko
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -3182,7 +3922,7 @@ GameObject:
   - component: {fileID: 708070429}
   - component: {fileID: 708070428}
   m_Layer: 0
-  m_Name: "\u0160lesvicko-Hol\u0161t\xFDnsko_0"
+  m_Name: "\u0160lesvicko-Hol\u0161t\xFDnsko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3277,6 +4017,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: "\u0160lesvicko-Hol\u0161t\xFDnsko"
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -3316,6 +4059,143 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 45ee7bdbe8ceecc4c817c83a2b87093d, type: 2}
+--- !u!1 &756418731
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 756418732}
+  - component: {fileID: 756418734}
+  - component: {fileID: 756418733}
+  m_Layer: 5
+  m_Name: DateText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &756418732
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 756418731}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.87375396, y: 0.6145217, z: 0.69066}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 947493773}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 807, y: 1}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &756418733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 756418731}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.9019608, g: 0.7607843, b: 0.47843137, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 30
+  m_fontSizeBase: 30
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &756418734
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 756418731}
+  m_CullTransparentMesh: 1
 --- !u!1 &825415979
 GameObject:
   m_ObjectHideFlags: 0
@@ -3330,7 +4210,7 @@ GameObject:
   - component: {fileID: 825415983}
   - component: {fileID: 825415982}
   m_Layer: 0
-  m_Name: Champagne a Lotrinsko_0
+  m_Name: Champagne a Lotrinsko
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3423,8 +4303,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Champagne a Lotrinsko
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -3464,6 +4347,143 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 4416a89bddd2285419fae2c2ef6bbdac, type: 2}
+--- !u!1 &882611652
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 882611653}
+  - component: {fileID: 882611655}
+  - component: {fileID: 882611654}
+  m_Layer: 5
+  m_Name: StatusText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &882611653
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882611652}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.8265351, y: 0.601996, z: 0.69063}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 947493773}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 538, y: -1}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &882611654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882611652}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.9019608, g: 0.7607843, b: 0.47843137, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 50
+  m_fontSizeBase: 50
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &882611655
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882611652}
+  m_CullTransparentMesh: 1
 --- !u!1 &909082253
 GameObject:
   m_ObjectHideFlags: 0
@@ -3571,8 +4591,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Skotsk\xE1 vyso\u010Dina a ostrovy_0"
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -3612,6 +4635,67 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: e625e2b503cc37747a1c39bf271c39df, type: 2}
+--- !u!1 &932989906
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 932989907}
+  - component: {fileID: 932989908}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &932989907
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 932989906}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 17.434387, y: 0, z: 1597.8513}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &932989908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 932989906}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78695d8bfc31a8043bb152b58e5f0551, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  playerCountry: "N\u011Bmeck\xE9 c\xEDsa\u0159stv\xED"
+  currentMoney: 500
+  upgradeCost: 100
+  day: 1
+  month: 1
+  year: 1910
+  secondsPerDay: 1
+  isPaused: 0
+  moneyText: {fileID: 117304983}
+  dateText: {fileID: 756418733}
+  speedStatusText: {fileID: 882611654}
+  provincePanel: {fileID: 1160484851}
+  provinceNameText: {fileID: 208033983}
+  provinceOwnerText: {fileID: 1645296803}
+  provincePopText: {fileID: 415730237}
+  provinceIncomeText: {fileID: 1297128090}
+  provinceLevelText: {fileID: 0}
 --- !u!1 &936516523
 GameObject:
   m_ObjectHideFlags: 0
@@ -3626,7 +4710,7 @@ GameObject:
   - component: {fileID: 936516527}
   - component: {fileID: 936516526}
   m_Layer: 0
-  m_Name: "\u010Cechy_0"
+  m_Name: "\u010Cechy"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3719,8 +4803,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "\u010Cechy"
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -3760,6 +4847,87 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 0afe6c51217761149a053489d8fb202b, type: 2}
+--- !u!1 &947493772
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 947493773}
+  - component: {fileID: 947493775}
+  - component: {fileID: 947493774}
+  m_Layer: 5
+  m_Name: TopBar
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &947493773
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 947493772}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.0002524, y: 2.9410975, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1811514942}
+  - {fileID: 117304982}
+  - {fileID: 756418732}
+  - {fileID: 882611653}
+  - {fileID: 176592794}
+  - {fileID: 1897707938}
+  m_Father: {fileID: 1716271608}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 6}
+  m_SizeDelta: {x: 0, y: 50}
+  m_Pivot: {x: 0.5, y: 1}
+--- !u!114 &947493774
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 947493772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 03b9ed344e816044e9d07120eabf3a5a, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &947493775
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 947493772}
+  m_CullTransparentMesh: 1
 --- !u!1 &962962123
 GameObject:
   m_ObjectHideFlags: 0
@@ -3774,7 +4942,7 @@ GameObject:
   - component: {fileID: 962962127}
   - component: {fileID: 962962126}
   m_Layer: 0
-  m_Name: Korsika_0
+  m_Name: Korsika
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3867,8 +5035,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Korsika
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -3922,7 +5093,7 @@ GameObject:
   - component: {fileID: 1021667327}
   - component: {fileID: 1021667326}
   m_Layer: 0
-  m_Name: "St\u0159edn\xED Uhry_0"
+  m_Name: "St\u0159edn\xED Uhry"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4015,8 +5186,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "St\u0159edn\xED Uhry"
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -4056,6 +5230,81 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: d7c5ec4ece73ef04eb29f17d11b3f3db, type: 2}
+--- !u!1 &1050416179
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1050416180}
+  - component: {fileID: 1050416182}
+  - component: {fileID: 1050416181}
+  m_Layer: 5
+  m_Name: Infracon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1050416180
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1050416179}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.2513744, y: 0.2513744, z: 0.2513744}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1160484852}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -30.1, y: -95.6}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1050416181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1050416179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: a8f80c4491275ec4099735790f382e15, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1050416182
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1050416179}
+  m_CullTransparentMesh: 1
 --- !u!1 &1050434998
 GameObject:
   m_ObjectHideFlags: 0
@@ -4206,8 +5455,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Northumbrie a Severn\xED Anglie_0"
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -4261,7 +5513,7 @@ GameObject:
   - component: {fileID: 1159752515}
   - component: {fileID: 1159752514}
   m_Layer: 0
-  m_Name: "Kyjevsk\xE1 gubernie_0"
+  m_Name: "Kyjevsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4356,6 +5608,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: "Kyjevsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -4395,6 +5650,89 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b60783a56460d6c40b3b484f03465e96, type: 2}
+--- !u!1 &1160484851
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1160484852}
+  - component: {fileID: 1160484854}
+  - component: {fileID: 1160484853}
+  m_Layer: 5
+  m_Name: ProvincePanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1160484852
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160484851}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.8974922, y: 1.8974922, z: 1.8974922}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 208033982}
+  - {fileID: 1645296802}
+  - {fileID: 415730236}
+  - {fileID: 1297128089}
+  - {fileID: 1255442864}
+  - {fileID: 1217798456}
+  - {fileID: 1328142334}
+  - {fileID: 1050416180}
+  m_Father: {fileID: 1716271608}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 294.6, y: 256.6}
+  m_SizeDelta: {x: 300, y: 260}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1160484853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160484851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: a7dfdfbbf702fe643ab56b8e05c8296b, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1160484854
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160484851}
+  m_CullTransparentMesh: 1
 --- !u!1 &1170754835
 GameObject:
   m_ObjectHideFlags: 0
@@ -4502,8 +5840,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Leinster_0
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -4557,7 +5898,7 @@ GameObject:
   - component: {fileID: 1181165106}
   - component: {fileID: 1181165105}
   m_Layer: 0
-  m_Name: "Pomo\u0159ansko_0"
+  m_Name: "Pomo\u0159ansko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4652,6 +5993,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: "Pomo\u0159ansko"
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -4705,7 +6049,7 @@ GameObject:
   - component: {fileID: 1185208115}
   - component: {fileID: 1185208114}
   m_Layer: 0
-  m_Name: "Archangelsk\xE1 gubernie_0"
+  m_Name: "Archangelsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4798,8 +6142,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Archangelsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -4853,7 +6200,7 @@ GameObject:
   - component: {fileID: 1199526202}
   - component: {fileID: 1199526201}
   m_Layer: 0
-  m_Name: Auvergne a Limousin_0
+  m_Name: Auvergne a Limousin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4946,8 +6293,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Auvergne a Limousin
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -4987,6 +6337,139 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 5b342eb29dae6ad4ea75bb76c54f42ce, type: 2}
+--- !u!1 &1217798455
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1217798456}
+  - component: {fileID: 1217798459}
+  - component: {fileID: 1217798458}
+  - component: {fileID: 1217798457}
+  m_Layer: 5
+  m_Name: UpgradeButton
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1217798456
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217798455}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.46637258, y: 0.8390339, z: 0.4316681}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 280744778}
+  m_Father: {fileID: 1160484852}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 22.7, y: -95.1}
+  m_SizeDelta: {x: 160, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1217798457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217798455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1217798458}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 932989908}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_MethodName: UpgradeSelectedProvince
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &1217798458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217798455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: a2fe9cdb3d1303940978cb846b9dfa86, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1217798459
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217798455}
+  m_CullTransparentMesh: 1
 --- !u!1 &1235102197
 GameObject:
   m_ObjectHideFlags: 0
@@ -5001,7 +6484,7 @@ GameObject:
   - component: {fileID: 1235102201}
   - component: {fileID: 1235102200}
   m_Layer: 0
-  m_Name: "Turkusk\xE1 a porijsk\xE1 gubernie_0"
+  m_Name: "Turkusk\xE1 a porijsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5094,8 +6577,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Turkusk\xE1 a porijsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -5135,6 +6621,143 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: d0285cd3dbaa4fe46b339781b0b400a5, type: 2}
+--- !u!1 &1255442863
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1255442864}
+  - component: {fileID: 1255442866}
+  - component: {fileID: 1255442865}
+  m_Layer: 5
+  m_Name: ProvLevelText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1255442864
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1255442863}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1160484852}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -88, y: -95.1}
+  m_SizeDelta: {x: 175, y: 45}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1255442865
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1255442863}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_sharedMaterial: {fileID: 4781971288332236329, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.9019608, g: 0.7607843, b: 0.47843137, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 18
+  m_fontSizeBase: 18
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1255442866
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1255442863}
+  m_CullTransparentMesh: 1
 --- !u!1 &1261694683
 GameObject:
   m_ObjectHideFlags: 0
@@ -5149,7 +6772,7 @@ GameObject:
   - component: {fileID: 1261694687}
   - component: {fileID: 1261694686}
   m_Layer: 0
-  m_Name: "Pobaltsk\xE9 gubernie_0"
+  m_Name: "Pobaltsk\xE9 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5242,8 +6865,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Pobaltsk\xE9 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -5283,6 +6909,143 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 70ad42744e678e64a9bdfd6e0e74dedb, type: 2}
+--- !u!1 &1297128088
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1297128089}
+  - component: {fileID: 1297128091}
+  - component: {fileID: 1297128090}
+  m_Layer: 5
+  m_Name: ProvIncomeText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1297128089
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1297128088}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1160484852}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -87.22902, y: -60}
+  m_SizeDelta: {x: 175, y: 45}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1297128090
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1297128088}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_sharedMaterial: {fileID: 4781971288332236329, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.9019608, g: 0.7607843, b: 0.47843137, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 18
+  m_fontSizeBase: 18
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1297128091
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1297128088}
+  m_CullTransparentMesh: 1
 --- !u!1 &1309617626
 GameObject:
   m_ObjectHideFlags: 0
@@ -5297,7 +7060,7 @@ GameObject:
   - component: {fileID: 1309617630}
   - component: {fileID: 1309617629}
   m_Layer: 0
-  m_Name: "Horn\xED Rakousko a Salcbursko_0"
+  m_Name: "Horn\xED Rakousko a Salcbursko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5390,8 +7153,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Horn\xED Rakousko a Salcbursko"
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -5431,6 +7197,160 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 2931d0481c207c94fa45f6aeda853c1c, type: 2}
+--- !u!1 &1328142333
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1328142334}
+  - component: {fileID: 1328142336}
+  - component: {fileID: 1328142335}
+  m_Layer: 5
+  m_Name: PopIcon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1328142334
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328142333}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.24869, y: 0.24869, z: 0.24869}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1160484852}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -29.7, y: -20.8}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1328142335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328142333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 34bf051cc3c4d7a468267b656695b489, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1328142336
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328142333}
+  m_CullTransparentMesh: 1
+--- !u!1 &1328491941
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1328491944}
+  - component: {fileID: 1328491943}
+  - component: {fileID: 1328491942}
+  m_Layer: 0
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1328491942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328491941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01614664b831546d2ae94a42149d80ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.UI.InputSystemUIInputModule
+  m_SendPointerHoverToParent: 1
+  m_MoveRepeatDelay: 0.5
+  m_MoveRepeatRate: 0.1
+  m_XRTrackingOrigin: {fileID: 0}
+  m_ActionsAsset: {fileID: -944628639613478452, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_PointAction: {fileID: -1654692200621890270, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_MoveAction: {fileID: -8784545083839296357, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_SubmitAction: {fileID: 392368643174621059, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_CancelAction: {fileID: 7727032971491509709, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_LeftClickAction: {fileID: 3001919216989983466, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_MiddleClickAction: {fileID: -2185481485913320682, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_RightClickAction: {fileID: -4090225696740746782, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_ScrollWheelAction: {fileID: 6240969308177333660, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_TrackedDevicePositionAction: {fileID: 6564999863303420839, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_TrackedDeviceOrientationAction: {fileID: 7970375526676320489, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_DeselectOnBackgroundClick: 1
+  m_PointerBehavior: 0
+  m_CursorLockBehavior: 0
+  m_ScrollDeltaPerTick: 6
+--- !u!114 &1328491943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328491941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventSystem
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!4 &1328491944
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328491941}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1351047128
 GameObject:
   m_ObjectHideFlags: 0
@@ -5445,7 +7365,7 @@ GameObject:
   - component: {fileID: 1351047132}
   - component: {fileID: 1351047131}
   m_Layer: 0
-  m_Name: "Rh\xF4ne-Alpes a Savojsko_0"
+  m_Name: "Rh\xF4ne-Alpes a Savojsko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5538,8 +7458,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Rh\xF4ne-Alpes a Savojsko"
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -5593,7 +7516,7 @@ GameObject:
   - component: {fileID: 1374708939}
   - component: {fileID: 1374708938}
   m_Layer: 0
-  m_Name: "\xDAdol\xED Loiry_0"
+  m_Name: "\xDAdol\xED Loiry"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5686,8 +7609,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "\xDAdol\xED Loiry"
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -5741,7 +7667,7 @@ GameObject:
   - component: {fileID: 1377217535}
   - component: {fileID: 1377217534}
   m_Layer: 0
-  m_Name: Slezsko_0
+  m_Name: Slezsko
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5836,6 +7762,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: Slezsko
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -5889,7 +7818,7 @@ GameObject:
   - component: {fileID: 1387910852}
   - component: {fileID: 1387910851}
   m_Layer: 0
-  m_Name: "Grodensk\xE1 gubernie_0"
+  m_Name: "Grodensk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5982,8 +7911,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Grodensk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -6037,7 +7969,7 @@ GameObject:
   - component: {fileID: 1402520184}
   - component: {fileID: 1402520183}
   m_Layer: 0
-  m_Name: "Breta\u0148_0"
+  m_Name: "Breta\u0148"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6130,8 +8062,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Breta\u0148"
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -6271,7 +8206,7 @@ GameObject:
   - component: {fileID: 1487439218}
   - component: {fileID: 1487439217}
   m_Layer: 0
-  m_Name: "Pechorsk\xFD \xFAjezd_0"
+  m_Name: "Pechorsk\xFD \xFAjezd"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6364,8 +8299,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Pechorsk\xFD \xFAjezd"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -6419,7 +8357,7 @@ GameObject:
   - component: {fileID: 1514823976}
   - component: {fileID: 1514823975}
   m_Layer: 0
-  m_Name: Sasko a Durynsko_0
+  m_Name: Sasko a Durynsko
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6514,6 +8452,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: Sasko a Durynsko
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -6567,7 +8508,7 @@ GameObject:
   - component: {fileID: 1533115404}
   - component: {fileID: 1533115403}
   m_Layer: 0
-  m_Name: "Languedoc a Provens\xE1lsko_0"
+  m_Name: "Languedoc a Provens\xE1lsko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6660,8 +8601,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Languedoc a Provens\xE1lsko"
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -6808,8 +8752,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Domovsk\xE1 hrabstv\xED a Lond\xFDn_0"
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -6956,8 +8903,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Connacht a Munster_0
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -7011,7 +8961,7 @@ GameObject:
   - component: {fileID: 1582425522}
   - component: {fileID: 1582425521}
   m_Layer: 0
-  m_Name: "Petrokovsk\xE1 gubernie_0"
+  m_Name: "Petrokovsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7104,8 +9054,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Petrokovsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -7337,7 +9290,7 @@ GameObject:
   - component: {fileID: 1640261732}
   - component: {fileID: 1640261731}
   m_Layer: 0
-  m_Name: "Chorvatsko-Slavonsko a Ji\u017En\xED Uhry_0"
+  m_Name: "Chorvatsko-Slavonsko a Ji\u017En\xED Uhry"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7430,8 +9383,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Chorvatsko-Slavonsko a Ji\u017En\xED Uhry"
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -7471,6 +9427,143 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 3dc683ea9373b194c8f125216270f04f, type: 2}
+--- !u!1 &1645296801
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1645296802}
+  - component: {fileID: 1645296804}
+  - component: {fileID: 1645296803}
+  m_Layer: 5
+  m_Name: ProvOwnerText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1645296802
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1645296801}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1160484852}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -87.42999, y: 20.9}
+  m_SizeDelta: {x: 175, y: 45}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1645296803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1645296801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_sharedMaterial: {fileID: 4781971288332236329, guid: a8c4615e20c0dbd4485042a1ba2f7ee5, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.9019608, g: 0.7607843, b: 0.47843137, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 18
+  m_fontSizeBase: 18
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1645296804
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1645296801}
+  m_CullTransparentMesh: 1
 --- !u!1 &1688815910
 GameObject:
   m_ObjectHideFlags: 0
@@ -7485,7 +9578,7 @@ GameObject:
   - component: {fileID: 1688815914}
   - component: {fileID: 1688815913}
   m_Layer: 0
-  m_Name: "Kursk\xE1 gubernie_0"
+  m_Name: "Kursk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7578,8 +9671,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Kursk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -7619,6 +9715,110 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 03a60e8d97d703d48a6cacc51240e62f, type: 2}
+--- !u!1 &1716271604
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1716271608}
+  - component: {fileID: 1716271607}
+  - component: {fileID: 1716271606}
+  - component: {fileID: 1716271605}
+  m_Layer: 5
+  m_Name: Canvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1716271605
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716271604}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GraphicRaycaster
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &1716271606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716271604}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 0
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 800, y: 600}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
+--- !u!223 &1716271607
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716271604}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!224 &1716271608
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716271604}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 947493773}
+  - {fileID: 1160484852}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!1 &1719052565
 GameObject:
   m_ObjectHideFlags: 0
@@ -7760,7 +9960,7 @@ GameObject:
   - component: {fileID: 1723383316}
   - component: {fileID: 1723383315}
   m_Layer: 0
-  m_Name: "Petrohradsk\xE1 gubernie_0"
+  m_Name: "Petrohradsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7853,8 +10053,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Petrohradsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -7908,7 +10111,7 @@ GameObject:
   - component: {fileID: 1728790266}
   - component: {fileID: 1728790265}
   m_Layer: 0
-  m_Name: "Vologdsk\xE1 gubernie_0"
+  m_Name: "Vologdsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8001,8 +10204,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Vologdsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -8056,7 +10262,7 @@ GameObject:
   - component: {fileID: 1754929020}
   - component: {fileID: 1754929019}
   m_Layer: 0
-  m_Name: "Vaask\xE1 gubernie_0"
+  m_Name: "Vaask\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8149,8 +10355,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Vaask\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -8204,7 +10413,7 @@ GameObject:
   - component: {fileID: 1764663775}
   - component: {fileID: 1764663774}
   m_Layer: 0
-  m_Name: "\u0160t\xFDrsko, Korutany a Kra\u0148sko_0"
+  m_Name: "\u0160t\xFDrsko, Korutany a Kra\u0148sko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8297,8 +10506,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "\u0160t\xFDrsko, Korutany a Kra\u0148sko"
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -8352,7 +10564,7 @@ GameObject:
   - component: {fileID: 1767065261}
   - component: {fileID: 1767065260}
   m_Layer: 0
-  m_Name: "Burgundsko a Franche-Comt\xE9_0"
+  m_Name: "Burgundsko a Franche-Comt\xE9"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8445,8 +10657,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Burgundsko a Franche-Comt\xE9"
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -8593,8 +10808,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Ulster_0
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -8648,7 +10866,7 @@ GameObject:
   - component: {fileID: 1799911940}
   - component: {fileID: 1799911939}
   m_Layer: 0
-  m_Name: "V\xFDchodn\xED Prusko_0"
+  m_Name: "V\xFDchodn\xED Prusko"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8743,6 +10961,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: "V\xFDchodn\xED Prusko"
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -8796,7 +11017,7 @@ GameObject:
   - component: {fileID: 1806135553}
   - component: {fileID: 1806135552}
   m_Layer: 0
-  m_Name: Bosna a Hercegovina_0
+  m_Name: Bosna a Hercegovina
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8889,8 +11110,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Bosna a Hercegovina
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -8944,7 +11168,7 @@ GameObject:
   - component: {fileID: 1809921328}
   - component: {fileID: 1809921327}
   m_Layer: 0
-  m_Name: Poitou a Charentes_0
+  m_Name: Poitou a Charentes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9037,8 +11261,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Poitou a Charentes
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -9078,6 +11305,81 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: fbdfa1f00c4ab5946b5d5d1cdb141092, type: 2}
+--- !u!1 &1811514941
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1811514942}
+  - component: {fileID: 1811514944}
+  - component: {fileID: 1811514943}
+  m_Layer: 5
+  m_Name: MoneyIcon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1811514942
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1811514941}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3.205344, y: 1.2274511, z: 1.2274511}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 947493773}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -657, y: 0}
+  m_SizeDelta: {x: 32, y: 32}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1811514943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1811514941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 468f54a78f218884da13ef0ae55707ea, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1811514944
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1811514941}
+  m_CullTransparentMesh: 1
 --- !u!1 &1824309701
 GameObject:
   m_ObjectHideFlags: 0
@@ -9092,7 +11394,7 @@ GameObject:
   - component: {fileID: 1824309705}
   - component: {fileID: 1824309704}
   m_Layer: 0
-  m_Name: "Novgordsk\xE1 gubernie_0"
+  m_Name: "Novgordsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9185,8 +11487,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Novgordsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -9240,7 +11545,7 @@ GameObject:
   - component: {fileID: 1831885877}
   - component: {fileID: 1831885876}
   m_Layer: 0
-  m_Name: "Doln\xED Rakousy_0"
+  m_Name: "Doln\xED Rakousy"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9333,8 +11638,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Doln\xED Rakousy"
   stateGroup: Rakousko-Uhersko
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.9528302, g: 0.85981655, b: 0.05842829, a: 1}
   hoverColor: {r: 1, g: 0.9856198, b: 0.6367924, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -9388,7 +11696,7 @@ GameObject:
   - component: {fileID: 1863099648}
   - component: {fileID: 1863099647}
   m_Layer: 0
-  m_Name: Nord-Pas-de-Calais a Pikardie_0
+  m_Name: Nord-Pas-de-Calais a Pikardie
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9481,8 +11789,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: Nord-Pas-de-Calais a Pikardie
   stateGroup: "Francouzsk\xE1 republika"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.6132076, g: 0.1787032, b: 0.17065683, a: 1}
   hoverColor: {r: 0.754717, g: 0.46635816, b: 0.51203877, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -9536,7 +11847,7 @@ GameObject:
   - component: {fileID: 1881389406}
   - component: {fileID: 1881389405}
   m_Layer: 0
-  m_Name: "Minsk\xE1 gubernie_0"
+  m_Name: "Minsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9629,8 +11940,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Minsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -9820,8 +12134,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Ji\u017En\xED a Jihoz\xE1padn\xED Anglie_0"
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -9861,6 +12178,81 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 24d9fdc755c01124da4970350d8e8fc6, type: 2}
+--- !u!1 &1897707937
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1897707938}
+  - component: {fileID: 1897707940}
+  - component: {fileID: 1897707939}
+  m_Layer: 5
+  m_Name: DateIcon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1897707938
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1897707937}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.92768633, y: 0.36131796, z: 0.36131796}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 947493773}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 668, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1897707939
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1897707937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 709d2ee3737bcfb4aba5c832f23caeaa, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1897707940
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1897707937}
+  m_CullTransparentMesh: 1
 --- !u!1 &1899404458
 GameObject:
   m_ObjectHideFlags: 0
@@ -9875,7 +12267,7 @@ GameObject:
   - component: {fileID: 1899404462}
   - component: {fileID: 1899404461}
   m_Layer: 0
-  m_Name: Braniborsko_0
+  m_Name: Braniborsko
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9970,6 +12362,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: Braniborsko
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -10023,7 +12418,7 @@ GameObject:
   - component: {fileID: 1920636955}
   - component: {fileID: 1920636954}
   m_Layer: 0
-  m_Name: "Por\xFDn\xED_0"
+  m_Name: "Por\xFDn\xED"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10118,6 +12513,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
   regionName: "Por\xFDn\xED"
   stateGroup: "N\u011Bmeck\xE9 C\xEDsa\u0159stv\xED"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0, g: 0.19215687, b: 0.3254902, a: 1}
   hoverColor: {r: 0.2, g: 0.5, b: 0.8, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -10171,7 +12569,7 @@ GameObject:
   - component: {fileID: 1932138005}
   - component: {fileID: 1932138004}
   m_Layer: 0
-  m_Name: "Tavrick\xE1 gubernie_0"
+  m_Name: "Tavrick\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10264,8 +12662,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Tavrick\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -10319,7 +12720,7 @@ GameObject:
   - component: {fileID: 1955188995}
   - component: {fileID: 1955188994}
   m_Layer: 0
-  m_Name: "Var\u0161avsk\xE1 gubernie_0"
+  m_Name: "Var\u0161avsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10412,8 +12813,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Var\u0161avsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -10467,7 +12871,7 @@ GameObject:
   - component: {fileID: 1974292127}
   - component: {fileID: 1974292126}
   m_Layer: 0
-  m_Name: "Vyborgsk\xE1 gubernie_0"
+  m_Name: "Vyborgsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10560,8 +12964,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Vyborgsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -10615,7 +13022,7 @@ GameObject:
   - component: {fileID: 2002535786}
   - component: {fileID: 2002535785}
   m_Layer: 0
-  m_Name: "Uleaborgsk\xE1 gubernie_0"
+  m_Name: "Uleaborgsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10708,8 +13115,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Uleaborgsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -10763,7 +13173,7 @@ GameObject:
   - component: {fileID: 2091039705}
   - component: {fileID: 2091039704}
   m_Layer: 0
-  m_Name: "Lublinsk\xE1 gubernie_0"
+  m_Name: "Lublinsk\xE1 gubernie"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10856,8 +13266,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Lublinsk\xE1 gubernie"
   stateGroup: "Rusk\xE9 imp\xE9rium"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.11774653, g: 0.9245283, b: 0.3418525, a: 1}
   hoverColor: {r: 0.23137255, g: 0.47843137, b: 0.29411766, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -11004,8 +13417,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b9a46a604250745b20fd011daf90da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RegionSelector
-  regionName: Bavorsko
+  regionName: "Skotsk\xE1 n\xED\u017Eina_0"
   stateGroup: "Spojen\xE9 kr\xE1lovstv\xED Velk\xE9 Brit\xE1nie a Irska"
+  population: 500000
+  baseIncome: 10
+  developmentLevel: 1
   normalColor: {r: 0.64285696, g: 0, b: 1, a: 1}
   hoverColor: {r: 0.9359829, g: 0.6525454, b: 0.9811321, a: 1}
   selectedColor: {r: 0, g: 0, b: 0, a: 1}
@@ -11052,3 +13468,6 @@ SceneRoots:
   - {fileID: 1629961645}
   - {fileID: 1719052567}
   - {fileID: 37174610}
+  - {fileID: 1716271608}
+  - {fileID: 1328491944}
+  - {fileID: 932989907}

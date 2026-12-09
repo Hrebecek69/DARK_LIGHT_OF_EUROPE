@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using System.Collections.Generic;
 
 public class RegionSelector : MonoBehaviour
@@ -60,6 +61,9 @@ public class RegionSelector : MonoBehaviour
 
     void OnMouseEnter()
     {
+        // Pokud je myš nad UI (lišta, tlaèítko, karta), kraj se nerozsvítí
+        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
+
         if (!IsThisSelected()) targetColor = hoverColor;
     }
 
@@ -70,6 +74,9 @@ public class RegionSelector : MonoBehaviour
 
     void OnMouseDown()
     {
+        // Pokud klikáš na UI (tlaèítko Stop, karta provincie), kliknutí neprojde na mapu
+        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
+
         // 2. kliknutí na stejný kraj -> vybere celý stát
         if (activeSelectedRegion == this && activeSelectedGroup == "")
         {
